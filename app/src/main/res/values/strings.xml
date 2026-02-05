@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">StrangeMath</string>
+
+    <string name="app_id">337096244488</string>
+    <string name="leaderboard_id">CgkIiPqB5OcJEAIQAQ</string>
+
+
+
+    <!-- string values for app -->
+    <string name="top">Most point : </string>
+    <string name="displayName"> Strange <HTML><b>Math</b></HTML></string>
+    <string name="last">Last point : </string>
+    <string name="gameOver">You failed</string>
+    <string name="shareSubject">Challenge me %1$ dMy point </string>
+
+    <!-- String values for Pause dialog -->
+    <string name="dialogTitle">Stopped !</string>
+    <string name="dialogTitle2">Continue ?</string>
+    <string name="dialogYes">Yes</string>
+    <string name="dialogNo">No</string>
+
+    <!-- String values for Rate dialog -->
+    <string name="rate">Rate</string>
+    <string name="rate_dialog_title">Rate us</string>
+    <string name="later">Later</string>
+    <string name="no_thanks">No thanks</string>
+</resources>

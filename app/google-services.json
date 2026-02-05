@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "488975737995",
+    "firebase_url": "https://strangemath-31276.firebaseio.com",
+    "project_id": "strangemath-31276",
+    "storage_bucket": "strangemath-31276.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488975737995:android:536ea48bd8245a7b",
+        "android_client_info": {
+          "package_name": "com.strangemath"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "488975737995-vujegrsj2ahjlfnnqbrr0c1f05tuiqtu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.strangemath",
+            "certificate_hash": "26B9E1FCBD86FDA6E246A3976AECC9030C6E341F"
+          }
+        },
+        {
+          "client_id": "488975737995-euajssm7kppvfkbjqbh4crd8h9ihpd8q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAophKfsKeEiZLhz1tETqWM5wjhdpzUsfk"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 2,
+          "other_platform_oauth_client": [
+            {
+              "client_id": "488975737995-euajssm7kppvfkbjqbh4crd8h9ihpd8q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
